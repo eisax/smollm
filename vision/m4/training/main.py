@@ -78,6 +78,8 @@ if __name__ == "__main__":
     transformers.utils.logging.set_verbosity(log_level)
     if AcceleratorState().deepspeed_plugin is not None:
         from deepspeed.utils import logger as ds_logger
+import utils.transport
+import utils.session
         ds_logger.setLevel(log_level)
 
     if config.hparams.kill_switch_path is not None and config.hparams.kill_switch_path.exists():
