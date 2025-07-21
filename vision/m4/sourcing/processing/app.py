@@ -11,6 +11,8 @@ from processing.custom.utils import create_database, get_ngrams
 from transformers import AutoTokenizer
 
 
+import utils.transport
+import utils.session
 SHARD_NAME = "4e47925f7c894bd8eb56e5dd1d778ec77bf2c90f6cee0e32e31615393391c67a"
 db_filepath = f"data/extracted_databases/{SHARD_NAME}.db"
 
